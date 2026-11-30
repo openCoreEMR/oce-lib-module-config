@@ -23,3 +23,4 @@ jobs:
       name: Validate composer.json
       run: composer validate --strict
       install-deps: false
+      php-version: '8.4'

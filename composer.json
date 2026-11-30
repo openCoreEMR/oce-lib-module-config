@@ -24,7 +24,7 @@
         "source": "https://github.com/opencoreemr/oce-lib-module-config"
     },
     "require": {
-        "php": ">=8.2",
+        "php": ">=8.4",
         "ext-filter": "*",
         "symfony/event-dispatcher": "^6.4 || ^7.0",
         "symfony/http-foundation": "^6.4 || ^7.0",

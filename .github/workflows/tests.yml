@@ -13,3 +13,5 @@ jobs:
     uses: openCoreEMR/github-workflows-public/.github/workflows/php-tests.yml@1.2.4
     permissions:
       contents: read
+    with:
+      php-versions: '["8.4","8.5"]'
