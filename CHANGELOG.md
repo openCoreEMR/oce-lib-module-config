@@ -1,5 +1,21 @@
 # Changelog
 
+## [0.10.0](https://github.com/openCoreEMR/oce-lib-module-config/compare/0.9.2...0.10.0) (2026-11-30)
+
+
+### ⚠ BREAKING CHANGES
+
+* **php:** the library no longer installs on PHP 8.2 or 8.3.
+
+### Code Refactoring
+
+* apply rector PHP 8.4 set ([d354d93](https://github.com/openCoreEMR/oce-lib-module-config/commit/d354d93cccd8b7c3750f3fdd0e0822ffed92273c))
+
+
+### Build System
+
+* **php:** raise the PHP floor from 8.2 to 8.4 ([9b5bb7f](https://github.com/openCoreEMR/oce-lib-module-config/commit/9b5bb7f6a9d0c1951f334a11cfb7b1bd90ee3e7d))
+
 ## [0.9.2](https://github.com/openCoreEMR/oce-lib-module-config/compare/0.9.1...0.9.2) (2026-10-21)
 
 
