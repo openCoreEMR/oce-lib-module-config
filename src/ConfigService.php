@@ -15,7 +15,7 @@ use OpenEMR\Common\Database\QueryUtils;
  */
 class ConfigService
 {
-    private const UPSERT_SQL = <<<'SQL'
+    private const string UPSERT_SQL = <<<'SQL'
         INSERT INTO `globals` (`gl_name`, `gl_index`, `gl_value`)
         VALUES (?, 0, ?)
         ON DUPLICATE KEY UPDATE `gl_value` = ?
@@ -34,7 +34,7 @@ class ConfigService
      */
     public function saveEncryptedSetting(string $key, string $value): void
     {
-        $encrypted = (new CryptoGen())->encryptStandard($value);
+        $encrypted = new CryptoGen()->encryptStandard($value);
         $this->saveSetting($key, $encrypted);
     }
 }

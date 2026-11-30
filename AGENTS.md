@@ -7,7 +7,7 @@ Shared configuration accessor library for OpenCoreEMR modules (`oce-module-*`).
 | Namespace | `OpenCoreEMR\ModuleConfig` |
 |-----------|---------------------------|
 | Composer name | `opencoreemr/oce-lib-module-config` |
-| PHP | >= 8.2, `declare(strict_types=1)` everywhere |
+| PHP | >= 8.4, `declare(strict_types=1)` everywhere |
 | Style | PSR-12 |
 | PHPStan | Level 10 |
 

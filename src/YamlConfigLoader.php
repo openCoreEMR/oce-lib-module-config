@@ -30,8 +30,8 @@ use Symfony\Component\Yaml\Yaml;
  */
 class YamlConfigLoader
 {
-    private const SECRETS_KEY = '_secrets';
-    private const PROVIDER_GCP = 'gcp-secret-manager';
+    private const string SECRETS_KEY = '_secrets';
+    private const string PROVIDER_GCP = 'gcp-secret-manager';
 
     public function __construct(private readonly ?SecretProviderInterface $secretProvider = null)
     {
@@ -67,12 +67,7 @@ class YamlConfigLoader
      */
     public function hasConfigFiles(array $paths): bool
     {
-        foreach ($paths as $path) {
-            if (file_exists($path)) {
-                return true;
-            }
-        }
-        return false;
+        return array_any($paths, fn(string $path): bool => file_exists($path));
     }
 
     /**

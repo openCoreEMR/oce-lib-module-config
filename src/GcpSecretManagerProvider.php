@@ -19,7 +19,7 @@ use OpenCoreEMR\ModuleConfig\Exception\SecretResolutionException;
  */
 class GcpSecretManagerProvider implements SecretProviderInterface
 {
-    private const CLIENT_CLASS = 'Google\Cloud\SecretManager\V1\Client\SecretManagerServiceClient';
+    private const string CLIENT_CLASS = 'Google\Cloud\SecretManager\V1\Client\SecretManagerServiceClient';
 
     /** @var array<string, string> Request-scoped cache: "project/secret/version" => value */
     private array $cache = [];
